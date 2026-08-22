@@ -1,0 +1,121 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Quiz box */
+.quiz-container {
+    width: 600px;
+    max-width: 90%;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Quiz title */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Question section */
+.question {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+
+/* Question heading */
+.question h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Options */
+label {
+    display: block;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Option hover */
+label:hover {
+    background-color: #e8ecff;
+    border-color: #667eea;
+}
+
+/* Radio button */
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #4c63c7;
+    transform: scale(1.02);
+}
+
+/* Result */
+#result {
+    margin-top: 25px;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    background-color: #e8ecff;
+    border-radius: 8px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .quiz-container {
+        width: auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .question {
+        padding: 15px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
